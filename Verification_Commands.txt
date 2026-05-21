@@ -1,0 +1,13 @@
+https://1r7uosu7j1.execute-api.us-east-1.amazonaws.com
+
+curl -X POST https://1r7uosu7j1.execute-api.us-east-1.amazonaws.com/request \
+  -H "Content-Type: application/json" \
+  -d '{"name": "Alice", "course": "AWS Certified Developer", "cost": 150}'
+
+  curl https://1r7uosu7j1.execute-api.us-east-1.amazonaws.com/request/8b869564-4843-47b7-8013-f8ed599160fb
+
+  curl -X POST https://1r7uosu7j1.execute-api.us-east-1.amazonaws.com/approval \
+  -H "Content-Type: application/json" \
+  -d '{"requestId": "8b869564-4843-47b7-8013-f8ed599160fb", "decision": "APPROVED", "taskToken": "AQB8AAAAKgAAAAMAAAAAAAAAAQ+x6BFjUvDKDx+wGZR1x5+lFoOQ0iGwlPFLBRUfs3TAR/KJY/6oPi8dx26rQJYcqannhDjRu6rJMJPbim+8S+tFURMmmm8ZjhiwooI=SoUncp4JWGtl4GMwMyC5LL4gOGbPdmNODuLUnzavcoBQ0+75IfdyZrNVjJk+HPKz+KjJiuiYa7+uIpAKky61++uqq3E8nDRAEKKuReQPTsCcop2OtUpIN/EKaNDwvOV6SuGG4TrWgWSkD23RBDhNb4waDix4V3WP+3PUJLli7/vuVnUxDr0SWIXTkiFCQg2YW4HUySkM4kimh+Olbcq4xRBfVkJ8Q4QLFMwbxnD6/4tNPwFDOphYTuTehLQ+q2GWxE+1EBawA1aBwzmsNcKVD7/SN6u0xvyD46DdbYZd1Lw+xP9peMlVhZfTLKeRiSUtoMc+fX8UsQPQ1qcofzE/l1Re277fAEpxjh+NUbxKmrExv3EiME560hGvg93SxQ1wcxwIgYM8RL+PiHMY9J6ZFfcNRAXcB4Z+QTyoVkUoQh9TipFywAPGfAKAXtLyS9YXnqjivuLrcN873LaIId3a7vV/G4kq1phJLfBfe+g4Vxyft6ko3iRZEVKZ8jKHAI0spxkXH0EGRyGF8vVxnPiX"}'
+
+  curl https://1r7uosu7j1.execute-api.us-east-1.amazonaws.com/request/8b869564-4843-47b7-8013-f8ed599160fb
